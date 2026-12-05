@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">sikhakxy</string>
+    <string name="landing_badge">EXCLUSIVE DROP</string>
+    <string name="landing_brand_name">sikhakxy</string>
+    <string name="landing_subtitle">A special note crafted just for you.\nTap below to reveal what is waiting inside.</string>
+    <string name="button_get_started">Get Started</string>
+    <string name="message_eyebrow">SPECIAL MESSAGE</string>
+    <string name="special_message_body">muk kolitai eai special message tu tuk dibole koise je he sikhak mohut bhal pai aru mur phalor pora tuk koisu kla english porh</string>
+    <string name="button_replay_reveal">Replay</string>
+    <string name="button_send_sparkle">Sparkle</string>
+    <string name="button_back_to_welcome">Back to home</string>
+    <string name="cd_crystal_seal">Luminous rose-gold crystal heart emblem</string>
+    <string name="cd_aurora_backdrop">Abstract glowing aurora silk background</string>
+    <string name="cd_back_button">Navigate back to welcome screen</string>
+    <string name="cd_replay_button">Replay message animation</string>
+    <string name="cd_sparkle_icon">Celebrate with sparkles</string>
+    <string name="cd_arrow_forward">Open special message</string>
+    <string name="cd_verified_heart">Special message heart badge</string>
+    <string name="message_footer_note">Delivered via sikhakxy</string>
+</resources>

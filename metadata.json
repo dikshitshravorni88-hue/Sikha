@@ -1,0 +1,6 @@
+{
+  "name": "sikhakxy",
+  "description": "A stylish animated greeting experience featuring a special bold message reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
